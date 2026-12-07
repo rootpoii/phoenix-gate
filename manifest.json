@@ -1,0 +1,16 @@
+{
+  "locators": [],
+  "gates": [
+    {
+      "name": "client.access.page",
+      "uses_str": ["desktop_access_gate_blocked"]
+    },
+    {
+      "name": "client.access.read",
+      "via_stub": {
+        "caller": "client.access.page",
+        "max_size": 64
+      }
+    }
+  ]
+}
