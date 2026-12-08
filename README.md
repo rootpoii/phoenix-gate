@@ -4,6 +4,9 @@ A small Windows tool that starts Discord Phoenix with its access gate open. It p
 process before Discord runs its first instruction, then exits. There is no DLL, no plugin, and no Phoenix file is
 changed.
 
+## Download
+https://phoenix.endcord.com
+
 ## What it does
 
 1. Starts `Discord.exe` with `CREATE_SUSPENDED`.
