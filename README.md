@@ -1,3 +1,5 @@
+# **BUILD DOES NOT WORK RIGHT NOW**
+
 # Phoenix Gate
 
 A small Windows tool that starts Discord Phoenix with its access gate open. It patches one function in the new
